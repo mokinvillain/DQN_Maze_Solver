@@ -1,0 +1,41 @@
+﻿  main.cpp
+C:\Users\A\Desktop\그래픽스실습\그래픽스실습\CGP2026\include\sb7.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'main.cpp'을(를) 컴파일하는 중)
+  
+C:\Users\A\Desktop\그래픽스실습\그래픽스실습\CGP2026\include\vmath.h(1022,13): warning C4244: '초기화 중': 'double'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+  (소스 파일 'main.cpp'을(를) 컴파일하는 중)
+  
+C:\Users\A\Desktop\그래픽스실습\그래픽스실습\CGP2026\graphix_app\utils.h(12,27): warning C4244: '인수': '_Rep'에서 'unsigned int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\A\Desktop\그래픽스실습\그래픽스실습\CGP2026\graphix_app\utils.h(12,27): warning C4244:         with
+C:\Users\A\Desktop\그래픽스실습\그래픽스실습\CGP2026\graphix_app\utils.h(12,27): warning C4244:         [
+C:\Users\A\Desktop\그래픽스실습\그래픽스실습\CGP2026\graphix_app\utils.h(12,27): warning C4244:             _Rep=std::chrono::system_clock::rep
+C:\Users\A\Desktop\그래픽스실습\그래픽스실습\CGP2026\graphix_app\utils.h(12,27): warning C4244:         ]
+  (소스 파일 'main.cpp'을(를) 컴파일하는 중)
+  
+C:\Users\A\Desktop\그래픽스실습\그래픽스실습\CGP2026\graphix_app\utils.h(31,27): warning C4244: '인수': '_Rep'에서 'unsigned int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\A\Desktop\그래픽스실습\그래픽스실습\CGP2026\graphix_app\utils.h(31,27): warning C4244:         with
+C:\Users\A\Desktop\그래픽스실습\그래픽스실습\CGP2026\graphix_app\utils.h(31,27): warning C4244:         [
+C:\Users\A\Desktop\그래픽스실습\그래픽스실습\CGP2026\graphix_app\utils.h(31,27): warning C4244:             _Rep=std::chrono::system_clock::rep
+C:\Users\A\Desktop\그래픽스실습\그래픽스실습\CGP2026\graphix_app\utils.h(31,27): warning C4244:         ]
+  (소스 파일 'main.cpp'을(를) 컴파일하는 중)
+  
+C:\Users\A\Desktop\그래픽스실습\그래픽스실습\CGP2026\graphix_app\losses.h(18,14): warning C4267: '초기화 중': 'size_t'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+  (소스 파일 'main.cpp'을(를) 컴파일하는 중)
+  
+C:\Users\A\Desktop\그래픽스실습\그래픽스실습\CGP2026\graphix_app\losses.h(46,14): warning C4267: '초기화 중': 'size_t'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+  (소스 파일 'main.cpp'을(를) 컴파일하는 중)
+  
+C:\Users\A\Desktop\그래픽스실습\그래픽스실습\CGP2026\graphix_app\DQNAgent.h(106,31): warning C4244: '초기화 중': '__int64'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+  (소스 파일 'main.cpp'을(를) 컴파일하는 중)
+  
+C:\Users\A\Desktop\그래픽스실습\그래픽스실습\CGP2026\graphix_app\Model.h(152,49): warning C4267: '인수': 'size_t'에서 'GLsizei'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+  (소스 파일 'main.cpp'을(를) 컴파일하는 중)
+  
+C:\Users\A\Desktop\그래픽스실습\그래픽스실습\CGP2026\graphix_app\Model.h(154,46): warning C4267: '인수': 'size_t'에서 'GLsizei'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+  (소스 파일 'main.cpp'을(를) 컴파일하는 중)
+  
+glfw3_d.lib(gamma.obj) : warning LNK4099: 'glfw3.pdb' PDB를 'glfw3_d.lib(gamma.obj)' 또는 'C:\Users\A\Desktop\그래픽스실습\그래픽스실습\CGP2026\x64\Debug\glfw3.pdb'에서 찾을 수 없습니다. 디버그 정보가 없는 것처럼 개체를 링크합니다.
+glfw3_d.lib(input.obj) : warning LNK4099: 'glfw3.pdb' PDB를 'glfw3_d.lib(input.obj)' 또는 'C:\Users\A\Desktop\그래픽스실습\그래픽스실습\CGP2026\x64\Debug\glfw3.pdb'에서 찾을 수 없습니다. 디버그 정보가 없는 것처럼 개체를 링크합니다.
+glfw3_d.lib(win32_time.obj) : warning LNK4099: 'glfw3.pdb' PDB를 'glfw3_d.lib(win32_time.obj)' 또는 'C:\Users\A\Desktop\그래픽스실습\그래픽스실습\CGP2026\x64\Debug\glfw3.pdb'에서 찾을 수 없습니다. 디버그 정보가 없는 것처럼 개체를 링크합니다.
+glfw3_d.lib(win32_window.obj) : warning LNK4099: 'glfw3.pdb' PDB를 'glfw3_d.lib(win32_window.obj)' 또는 'C:\Users\A\Desktop\그래픽스실습\그래픽스실습\CGP2026\x64\Debug\glfw3.pdb'에서 찾을 수 없습니다. 디버그 정보가 없는 것처럼 개체를 링크합니다.
+  graphix_app.vcxproj -> C:\Users\A\Desktop\그래픽스실습\그래픽스실습\CGP2026\x64\Debug\graphix_app.exe
