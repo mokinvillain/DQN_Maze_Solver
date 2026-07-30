@@ -23,7 +23,7 @@ OpenGL 기반의 3D 미로 환경에서 별도의 딥러닝 프레임워크(PyTo
     * `1`: Turn Left (90°)
     * `2`: Turn Right (90°) (수정가능)
 
-# Engineering Challenges & Troubleshooting
+# Troubleshooting
 
 C++로 역전파 및 강화학습 알고리즘을 구축하면서 발생했던 안정성 문제들과 이를 해결한 과정입니다.
 
