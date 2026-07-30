@@ -44,3 +44,5 @@ C++로 역전파 및 강화학습 알고리즘을 구축하면서 발생했던 �
   * 역전파 수행 직전 **Single Sample Forward Pass를 재실행**하여 내부 레이어 메모리 상태를 완벽 동기화하는 구조로 리팩토링.
 
 사용 IDE : visual studio 2022
+
+<img width="800" height="450" alt="2026-07-3023-42-02-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/209d1578-646f-4543-8d3a-d8ca1cfc8720" />
