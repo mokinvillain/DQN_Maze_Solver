@@ -42,5 +42,5 @@ C++로 역전파 및 강화학습 알고리즘을 구축하면서 발생했던 �
   1. Forward-Backward Pass 간 Layer `input` 상태의 동기화 오차로 인해 ReLU 계층에서 Gradient가 0으로 고사함 (Dying ReLU).
   2. 모델이 학습을 포기하고 모든 Action에 동일한 Constant Q-value를 반환하게 됨.
 * **해결**:
-  * `ReLU` 대신 음수 영역 기울기를 보장하는 **`Leaky ReLU`**로 활성화 함수 전환.
+  * `ReLU` 대신 음수 영역 기울기를 보장하는 **Leaky ReLU**로 활성화 함수 전환.
   * 역전파 수행 직전 **Single Sample Forward Pass를 재실행**하여 내부 레이어 메모리 상태를 완벽 동기화하는 구조로 리팩토링.
