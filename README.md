@@ -1,5 +1,3 @@
-사용 IDE : visual studio 2022
-
 OpenGL 기반의 3D 미로 환경에서 별도의 딥러닝 프레임워크(PyTorch, TensorFlow 등) 없이 순수 C++로 DQN(Deep Q-Network) 및 신경망 오차역전파 엔진을 직접 구현하여 에이전트를 학습시키는 강화학습 프로젝트입니다.
 
 ---
@@ -44,3 +42,5 @@ C++로 역전파 및 강화학습 알고리즘을 구축하면서 발생했던 �
 * **해결**:
   * `ReLU` 대신 음수 영역 기울기를 보장하는 **Leaky ReLU**로 활성화 함수 전환.
   * 역전파 수행 직전 **Single Sample Forward Pass를 재실행**하여 내부 레이어 메모리 상태를 완벽 동기화하는 구조로 리팩토링.
+
+사용 IDE : visual studio 2022
